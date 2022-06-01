@@ -1,3 +1,3 @@
-Welcome to the BattleLiveRedux wiki!
+# Welcome to the BattleLiveRedux wiki!
 
-[STORYBOARD](https://github.com/dmitriygrushin/BattleLiveRedux/wiki/Storyboard)
+## [STORYBOARD](https://github.com/dmitriygrushin/BattleLiveRedux/wiki/Storyboard)
