@@ -1,0 +1,23 @@
+
+# Authentication
+***
+## Registration
+![1-Authentication-Registration](https://user-images.githubusercontent.com/92273103/171473161-d47c6a49-a6ac-480e-b428-d74bd0c14c4f.png)
+
+## Login
+![2-Authentication-Login](https://user-images.githubusercontent.com/92273103/171473175-402a4757-2d3a-45de-ab1d-4d4a30d6b7ef.png)
+
+# Room CRUD
+***
+## Create
+![3-Room-Create](https://user-images.githubusercontent.com/92273103/171473631-a14d7ca1-6267-4876-9c07-15d5c31a3a11.png)
+
+## Read
+![4-Room-Read](https://user-images.githubusercontent.com/92273103/171473641-1fd0e1cc-4722-47b2-91a8-2ccd5b96da54.png)
+
+## Update
+![5-Room-Update](https://user-images.githubusercontent.com/92273103/171473652-9b80148b-f416-4f4c-a8c9-54fd9be3360e.png)
+
+## Delete
+![6-Room-Delete](https://user-images.githubusercontent.com/92273103/171473663-fe891f88-0507-4e35-a860-a32ca04381ae.png)
+
