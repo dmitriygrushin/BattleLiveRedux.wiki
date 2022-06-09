@@ -7,6 +7,9 @@
 ## Login
 ![2-Authentication-Login](https://user-images.githubusercontent.com/92273103/171473175-402a4757-2d3a-45de-ab1d-4d4a30d6b7ef.png)
 
+## Logout
+![3-Authentication-Logout](https://user-images.githubusercontent.com/92273103/172949862-87f57529-184f-4b52-a8df-b6334e6abd74.png)
+
 # Room CRUD
 ***
 ## Create
