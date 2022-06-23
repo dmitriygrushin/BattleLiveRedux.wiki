@@ -24,3 +24,11 @@
 ## Delete
 ![6-Room-Delete](https://user-images.githubusercontent.com/92273103/171473663-fe891f88-0507-4e35-a860-a32ca04381ae.png)
 
+# Rap-Room Features
+***
+## Chat
+![Room-Chat](https://user-images.githubusercontent.com/92273103/175321686-a553493d-2a33-4abd-bee7-6fa0a9be6df2.png)
+
+## User List
+![Room-User-List](https://user-images.githubusercontent.com/92273103/175321755-5eea14a6-5ab7-4ec3-8930-750c3dffc8ec.png)
+
