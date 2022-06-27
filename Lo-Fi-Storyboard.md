@@ -32,3 +32,6 @@
 ## User List
 ![Room-User-List](https://user-images.githubusercontent.com/92273103/175321755-5eea14a6-5ab7-4ec3-8930-750c3dffc8ec.png)
 
+## Webcam and Microphone 
+![Room - Webcam and Microphone](https://user-images.githubusercontent.com/92273103/176031492-ffe7b8a3-be8a-4585-b32c-3cb539abfa4d.png)
+
