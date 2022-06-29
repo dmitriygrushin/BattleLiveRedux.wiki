@@ -35,3 +35,14 @@
 ## Webcam and Microphone 
 ![Room - Webcam and Microphone](https://user-images.githubusercontent.com/92273103/176031492-ffe7b8a3-be8a-4585-b32c-3cb539abfa4d.png)
 
+### Event Loop
+***
+#### Rapper Queue
+![Room-Rapper_Queue](https://user-images.githubusercontent.com/92273103/176470355-d4a5e690-9a9f-427e-958e-6288fc8f40ff.png)
+
+#### Stream Privileges
+![Room-Stream_Privileges](https://user-images.githubusercontent.com/92273103/176470404-d207e03b-4f03-4aa3-98de-f449b513115a.png)
+
+#### Voting
+![Room-Voting](https://user-images.githubusercontent.com/92273103/176470440-278c0e4b-0b4b-434e-8362-4ed21ecdc038.png)
+
